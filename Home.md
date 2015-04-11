@@ -9,9 +9,9 @@ Help:
 
 Pages:
 
-  * [Contributing]: To contribute.
-  * [ThirdParty]: A list of 3rd party integrations with asyncio.
-  * [Benchmarks]: asyncio benchmarks
+  * [[Contributing]]: To contribute.
+  * [[ThirdParty]]: A list of 3rd party integrations with asyncio.
+  * [[Benchmarks]]: asyncio benchmarks
 
 The asyncio module provides infrastructure for writing single-threaded concurrent code using coroutines, multiplexing I/O access over sockets and other resources, running network clients and servers, and other related primitives. Here is a more detailed list of the package contents:
 
