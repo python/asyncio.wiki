@@ -7,6 +7,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
   * [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
   * [aiorwlock](https://pypi.python.org/pypi/aiorwlock): Read write lock for asyncio
   * [aioutils](https://pypi.python.org/pypi/aioutils): Python3 Asyncio Utils, Group (like gevent.pool.Group), Pool (like event.poo.Pool), Bag and OrderedBag
+  * [AsyncSSH](https://github.com/ronf/asyncssh): SSH client and server implementation
   * [tasklocals](https://github.com/vkryachko/tasklocals): Task-local variables
   * [pytest-asyncio](https://github.com/Tinche/pytest-asyncio): Pytest support for asyncio
 
