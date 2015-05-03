@@ -18,7 +18,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
   * **DNS**: [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
   * **ElasticSearch**: [aioes](http://aioes.readthedocs.org/): ElasticSearch client library
   * **Etcd**: [aioetcd](https://github.com/lisael/aioetcd): Coroutine-based etcd client
-  * **HTTP**: [aiohttp](https://github.com/KeepSafe/aiohttp): http client and server infrastructure for asyncio
+  * **HTTP**: [aiohttp.requests](http://aiohttp.readthedocs.org/en/latest/client.html): http client with Requests-like API.
   * **IRC**:
       * [irc3](https://irc3.readthedocs.org/), plugable irc client library based on python's asyncio
       * [bottom](https://github.com/numberoverzero/bottom), asyncio-based rfc2812-compliant IRC Client
@@ -30,6 +30,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
       * [asyncio-redis](http://asyncio-redis.readthedocs.org/), Redis client with pubsub support
       * [aioredis](http://aioredis.readthedocs.org/), Yet another Redis client
   * **SSH**: [AsyncSSH](https://github.com/ronf/asyncssh): SSH client and server implementation
+  * **WebSockets**: [aiohttp.ws_connect](http://aiohttp.readthedocs.org/en/latest/client_websockets.html): WebSockets client
   * **XMPP (Jabber)**: [slixmpp](http://git.poez.io/slixmpp), SleekXMPP (XMPP Library) fork using asyncio, for poezio
 
 ## Servers ##
