@@ -3,62 +3,74 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
 # Libraries #
 
   * [aiofiles](https://github.com/Tinche/aiofiles/): File support for asyncio
-  * [aiohttp](https://github.com/KeepSafe/aiohttp): http client and server infrastructure for asyncio
-  * [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
   * [aiorwlock](https://pypi.python.org/pypi/aiorwlock): Read write lock for asyncio
   * [aioutils](https://pypi.python.org/pypi/aioutils): Python3 Asyncio Utils, Group (like gevent.pool.Group), Pool (like event.poo.Pool), Bag and OrderedBag
-  * [AsyncSSH](https://github.com/ronf/asyncssh): SSH client and server implementation
   * [tasklocals](https://github.com/vkryachko/tasklocals): Task-local variables
-  * [pytest-asyncio](https://github.com/Tinche/pytest-asyncio): Pytest support for asyncio
+  * [pytest-asyncio](https://github.com/pytest-dev/pytest-asyncio): Pytest support for asyncio
 
-# Clients #
+# Protocols implementations #
 
-  * Asterisk: [panoramisk](https://panoramisk.readthedocs.org/), a library based on python’s asyncio to play with asterisk‘s manager
-  * ElasticSearch: [aioes](http://aioes.readthedocs.org/), client library
-  * IRC: [irc3](https://irc3.readthedocs.org/), plugable irc client library based on python's asyncio
-  * IRC: [bottom](https://github.com/numberoverzero/bottom), asyncio-based rfc2812-compliant IRC Client
-  * XMPP (Jabber): [slixmpp](http://git.poez.io/slixmpp), SleekXMPP (XMPP Library) fork using asyncio, for poezio
+## Clients ##
 
-# Databases #
+  * **AMQP**: [aioamqp](https://github.com/dzen/aioamqp): AMQP implementation using asyncio (Used by RabbitMQ)
+  * **AMI**: [panoramisk](https://panoramisk.readthedocs.org/), a library to play with Asterisk's protocols: AMI and FastAGI
+  * **CouchDB**: [aiocouchdb](http://aiocouchdb.readthedocs.org), CouchDB client
+  * **DNS**: [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
+  * **ElasticSearch**: [aioes](http://aioes.readthedocs.org/), client library
+  * **HTTP**: [aiohttp](https://github.com/KeepSafe/aiohttp): http client and server infrastructure for asyncio
+  * **IRC**:
+      * [irc3](https://irc3.readthedocs.org/), plugable irc client library based on python's asyncio
+      * [bottom](https://github.com/numberoverzero/bottom), asyncio-based rfc2812-compliant IRC Client
+  * **memcached**: [aiomemcache](https://github.com/fafhrd91/aiomemcache), minimal memcached client
+  * **MongoDB**: [asyncio-mongo](https://bitbucket.org/mrdon/asyncio-mongo), MongoDB driver (ported from Twisted)
+  * **MySQL**: [aiomysql](https://github.com/aio-libs/aiomysql), MySQL driver
+  * **PostgreSQL**: [aiopg](http://aiopg.readthedocs.org/), PostgreSQL client library built on top of psycopg2
+  * **Redis**:
+      * [asyncio-redis](http://asyncio-redis.readthedocs.org/), Redis client with pubsub support
+      * [aioredis](http://aioredis.readthedocs.org/), Yet another Redis client
+  * **SSH**: [AsyncSSH](https://github.com/ronf/asyncssh): SSH client and server implementation
+  * **XMPP (Jabber)**: [slixmpp](http://git.poez.io/slixmpp), SleekXMPP (XMPP Library) fork using asyncio, for poezio
 
-SQL drivers:
+## Servers ##
 
-  * MySQL: [aiomysql](https://github.com/aio-libs/aiomysql), MySQL driver
-  * PostgreSQL: [aiopg](http://aiopg.readthedocs.org/), PostgreSQL client library built on top of psycopg2
+  * **FastAGI**: [panoramisk](https://panoramisk.readthedocs.org/), a library to play with Asterisk's protocols: AMI and FastAGI
+  * **IRC**: [irc3d](https://github.com/gawel/irc3/tree/master/irc3d), irc server library based on irc3
+  * **HTTP**: [aiohttp](https://github.com/KeepSafe/aiohttp): http client and server infrastructure for asyncio
+  * **SSH**: [AsyncSSH](https://github.com/ronf/asyncssh): SSH client and server implementation
 
-NoSQL and key-value store drivers:
+# Web Frameworks #
 
-  * CouchDB: [aiocouchdb](http://aiocouchdb.readthedocs.org), CouchDB client
-  * memcached: [aiomemcache](https://github.com/fafhrd91/aiomemcache), minimal memcached client
-  * MongoDB: [asyncio-mongo](https://bitbucket.org/mrdon/asyncio-mongo), MongoDB driver (ported from Twisted)
-  * redis: [asyncio-redis](http://asyncio-redis.readthedocs.org/), Redis client
-  * redis: [aioredis](http://aioredis.readthedocs.org/), Yet another Redis client
+## For classical HTTP/1.1 protocol ##
 
-ORM:
+Looking for WSGI? Read this thread: [WSGI implementation compatible with asyncio?](https://groups.google.com/forum/#!topic/python-tulip/Gs3bZ2AbS9o).
 
-  * [peewee](https://peewee.readthedocs.org/): [peewee-async](http://peewee-async.readthedocs.org/en/latest/), library providing asynchronous interface powered by asyncio for peewee ORM.
-
-# Web frameworks #
-
+  * [aiohttp.web](http://aiohttp.readthedocs.org/en/latest/web.html): a Flask-like API to build quickly HTTP applications, made by the creators of [aiohttp](https://github.com/KeepSafe/aiohttp).
   * [aiopyramid](https://pypi.python.org/pypi/aiopyramid): Tools for running [pyramid](https://pypi.python.org/pypi/pyramid) using asyncio.
   * [aiowsgi](https://github.com/gawel/aiowsgi): minimalist wsgi server using asyncio
-  * [API hour](https://pypi.python.org/pypi/api_hour): Write efficient network daemons (HTTP, SSH, ...) with ease.
-  * [AutobahnPython](https://github.com/tavendo/AutobahnPython): WebSocket and WAMP framework
   * [interest](https://pypi.python.org/pypi/interest): event-driven web framework on top of aiohttp/asyncio.
   * [muffin](https://github.com/klen/muffin): A web framework based on Asyncio stack (early alpha)
   * [nacho](https://github.com/avelino/nacho): web framework
   * [Pulsar](http://pythonhosted.org/pulsar/): Event driven concurrent framework for python. With pulsar you can write asynchronous servers performing one or several activities in different threads and/or processes.
   * [rainfall](https://github.com/mind1master/rainfall): another web framework
   * [Vase](https://github.com/vkryachko/Vase): web framework
+
+## For WebSockets ##
+
+  * [aiohttp.web](http://aiohttp.readthedocs.org/en/latest/web.html): a Flask-like API to build quickly HTTP applications, made by the creators of [aiohttp](https://github.com/KeepSafe/aiohttp).
+  * [AutobahnPython](https://github.com/tavendo/AutobahnPython): WebSocket and WAMP framework
   * [websockets](https://github.com/aaugustin/websockets): Websockets library
   * [WebSocket-for-Python](https://github.com/Lawouach/WebSocket-for-Python): another websocket library
 
-Looking for WSGI? Read this thread: [WSGI implementation compatible with asyncio?](https://groups.google.com/forum/#!topic/python-tulip/Gs3bZ2AbS9o).
 
-# Integration with other application libraries #
+# ORMs #
 
-  * [aioamqp](https://github.com/dzen/aioamqp): AMQP implementation using asyncio
-  * gunicorn: gunicorn has gaiohttp worker built on top of aiohttp library
+  * [aiopg.sa](http://aiopg.readthedocs.org/en/stable/sa.html): support for SQLAlchemy functional SQL layer, based on aiopg
+  * [peewee](https://peewee.readthedocs.org/): [peewee-async](http://peewee-async.readthedocs.org/en/latest/), library providing asynchronous interface powered by asyncio for peewee ORM.
+
+# Integration with other applications #
+
+  * [API-Hour](https://pypi.python.org/pypi/api_hour): Transform easily your AsyncIO server source code (HTTP, SSH, ...) to be multiprocess: it will help to improve the efficency on multi-CPU servers.
+  * [Gunicorn](http://www.gunicorn.org/): Gunicorn has gaiohttp worker built on top of aiohttp library
 
 # Run asyncio on top of #
 
@@ -100,3 +112,5 @@ The Linux kernel provides asynchronous operations on the filesystem (aio), but i
 The GNU C library (glibc) implements the POSIX aio interface, but it is implemented with threads. See [aio(7) manual page](http://man7.org/linux/man-pages/man7/aio.7.html).
 
 Recent discussion on the Linux Kernel: [Non-blocking buffered file read operations](http://lwn.net/Articles/612483/) (September 2014).
+
+For now, the workaround is to use [aiofiles](https://github.com/Tinche/aiofiles/) that uses threads to handle files.
