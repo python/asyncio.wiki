@@ -9,7 +9,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
 
 ## Unit testing ##
 
-  * [asynctest](https://github.com/Martiusweb/asynctest/): Enhance the standard unittest package with features for testing asyncio libraries
+  * [asynctest](https://github.com/Martiusweb/asynctest/): Enhance the standard unittest package for testing asyncio libraries
   * [pytest-asyncio](https://github.com/pytest-dev/pytest-asyncio): Pytest support for asyncio
 
 # Protocols implementations #
