@@ -110,6 +110,7 @@ Some people have already written adapters for integrating asyncio with other asy
   * [ipython-yf](https://github.com/tecki/ipython-yf):  An ipython extension to make it asyncio compatible
   * [aiogearman](https://github.com/jettify/aiogearman): asyncio [gearman](http://gearman.org/) support. Gearman provides a generic application framework to farm out work to other machines or processes that are better suited to do the work.
   * Serial port using the serial module, see [using serial port in python3 asyncio](https://stackoverflow.com/questions/21666106/using-serial-port-in-python3-asyncio) at Stackoverflow, serial.Serial can be registered with loop.add\_reader().
+  * [GoogleScraper](https://github.com/NikolaiT/GoogleScraper): A Python module to scrape several search engines (like Google, Yandex, Bing, Duckduckgo, Baidu and others) by using proxies (socks4/5, http proxy) and with many different IP's.
 
 # Filesystem #
 
