@@ -102,6 +102,7 @@ Some people have already written adapters for integrating asyncio with other asy
 
 # Misc #
 
+  * [aioauth-client](https://github.com/klen/aioauth-client): OAuth1/2 support (authorization, resource's loading)
   * [aiocron](https://github.com/gawel/aiocron/): Crontabs for asyncio
   * [aiomas](http://stefan.sofa-rockers.org/2015/02/13/aiomas/): A library for multi-agent systems and RPC based on asyncio
   * [aiotest](https://bitbucket.org/haypo/aiotest/): test suite to validate an implementation of the asyncio API
