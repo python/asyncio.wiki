@@ -22,6 +22,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
   * **DNS**: [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
   * **ElasticSearch**: [aioes](http://aioes.readthedocs.org/): ElasticSearch client library
   * **Etcd**: [aioetcd](https://github.com/lisael/aioetcd): Coroutine-based etcd client
+  * **Google Hangouts**: [hangups](https://github.com/tdryer/hangups): Client for Google Hangouts
   * **HTTP**: [aiohttp.requests](http://aiohttp.readthedocs.org/en/latest/client.html): http client with Requests-like API.
   * **IRC**:
       * [irc3](https://irc3.readthedocs.org/), plugable irc client library based on python's asyncio
