@@ -1,5 +1,6 @@
 # asyncio benchmarks #
 
+  * [Python's Web Framework Benchmarks](http://klen.github.io/py-frameworks-bench/): Irill Klenov, 15 June 2015
   * [TechEmpower FrameworkBenchmarks round 10: The Python results](http://blog.gmludo.eu/2015/04/techempower-frameworkbenchmarks-round-10.html): Ludovic Gasc, 27 April 2015
   * [Macro-benchmark with Django, Flask and AsyncIO (aiohttp.web+API-Hour)](http://blog.gmludo.eu/2015/02/macro-benchmark-with-django-flask-and-asyncio.html): Ludovic Gasc, 25 February 2015
   * [bigdata](https://bitbucket.org/zzzeek/bigdata/) (created: 2015-02-16): INSERT queries to a PostgreSQL server, asyncio vs gevent vs threads; article: [Asynchronous Python and Databases](http://techspot.zzzeek.org/2015/02/15/asynchronous-python-and-databases/) (Mike Bayer, 2015-02-15)
