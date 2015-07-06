@@ -3,7 +3,7 @@ The Tulip project is the [asyncio module](https://docs.python.org/dev/library/as
 Help:
 
   * [asyncio documentation](https://docs.python.org/dev/library/asyncio.html)
-  * [asyncio examples](https://code.google.com/p/tulip/source/browse/#hg%2Fexamples)
+  * [asyncio examples](https://github.com/python/asyncio/tree/master/examples)
   * Mailing list: [python-tulip Google Group](https://groups.google.com/forum/?fromgroups#!forum/python-tulip)
   * IRC: `#asyncio` channel on the [Freenode network](https://freenode.net/)
 
