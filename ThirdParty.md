@@ -76,6 +76,7 @@ Looking for WSGI? Read this thread: [WSGI implementation compatible with asyncio
 # ORMs #
 
   * [aiopg.sa](http://aiopg.readthedocs.org/en/stable/sa.html): support for SQLAlchemy functional SQL layer, based on aiopg
+  * [aiomysql.sa](http://aiomysql.readthedocs.org/en/latest/sa.html): support for SQLAlchemy functional SQL layer, based on aiomysql
   * [peewee](https://peewee.readthedocs.org/): [peewee-async](http://peewee-async.readthedocs.org/en/latest/), library providing asynchronous interface powered by asyncio for peewee ORM.
 
 # Integration with other applications #
