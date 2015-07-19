@@ -29,8 +29,11 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
       * [bottom](https://github.com/numberoverzero/bottom), asyncio-based rfc2812-compliant IRC Client
   * **memcached**: [aiomemcache](https://github.com/fafhrd91/aiomemcache), minimal memcached client
   * **MongoDB**: [asyncio-mongo](https://bitbucket.org/mrdon/asyncio-mongo), MongoDB driver (ported from Twisted)
+  * **MPD**: [aiompd](https://github.com/zzzsochi/aiompd), Music Player Daemon client for AsyncIO
   * **MySQL**: [aiomysql](https://github.com/aio-libs/aiomysql), MySQL driver
-  * **PostgreSQL**: [aiopg](http://aiopg.readthedocs.org/), PostgreSQL client library built on top of psycopg2
+  * **PostgreSQL**:
+      * [aiopg](http://aiopg.readthedocs.org/), PostgreSQL client library built on top of psycopg2
+      * [aiopg8000](https://github.com/realazthat/aiopg8000), A Pure-Python PostgreSQL driver for AsyncIO
   * **Redis**:
       * [asyncio-redis](http://asyncio-redis.readthedocs.org/), Redis client with pubsub support
       * [aioredis](http://aioredis.readthedocs.org/), Yet another Redis client
@@ -51,10 +54,11 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
 
 Looking for WSGI? Read this thread: [WSGI implementation compatible with asyncio?](https://groups.google.com/forum/#!topic/python-tulip/Gs3bZ2AbS9o).
 
-  * [aiohttp.web](http://aiohttp.readthedocs.org/en/latest/web.html): a Flask-like API to build quickly HTTP applications, made by the creators of [aiohttp](https://github.com/KeepSafe/aiohttp).
-  * [aiopyramid](https://pypi.python.org/pypi/aiopyramid): Tools for running [pyramid](https://pypi.python.org/pypi/pyramid) using asyncio.
+  * [aiohttp.web](http://aiohttp.readthedocs.org/en/latest/web.html): a Flask-like API to build quickly HTTP applications, made by the creators of [aiohttp](https://github.com/KeepSafe/aiohttp)
+  * [aiopyramid](https://pypi.python.org/pypi/aiopyramid): Tools for running [pyramid](https://pypi.python.org/pypi/pyramid) using asyncio
+  * [aiotraversal](https://github.com/zzzsochi/aiotraversal): Web framework for big complicated applications based on aiohttp
   * [aiowsgi](https://github.com/gawel/aiowsgi): minimalist wsgi server using asyncio
-  * [interest](https://pypi.python.org/pypi/interest): event-driven web framework on top of aiohttp/asyncio.
+  * [interest](https://pypi.python.org/pypi/interest): event-driven web framework on top of aiohttp/asyncio
   * [muffin](https://github.com/klen/muffin): A web framework based on Asyncio stack (early alpha)
   * [nacho](https://github.com/avelino/nacho): web framework
   * [Pulsar](http://pythonhosted.org/pulsar/): Event driven concurrent framework for python. With pulsar you can write asynchronous servers performing one or several activities in different threads and/or processes.
