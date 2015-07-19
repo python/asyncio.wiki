@@ -16,7 +16,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
 
 ## Clients ##
 
-  * **AMQP**: [aioamqp](https://github.com/dzen/aioamqp): AMQP implementation using asyncio (Used by RabbitMQ)
+  * **AMQP**: [aioamqp](https://github.com/Polyconseil/aioamqp): AMQP implementation using asyncio (Used by RabbitMQ)
   * **AMI**: [panoramisk](https://panoramisk.readthedocs.org/), a library to play with Asterisk's protocols: AMI and FastAGI
   * **CouchDB**: [aiocouchdb](http://aiocouchdb.readthedocs.org), CouchDB client
   * **DNS**: [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
