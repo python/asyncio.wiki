@@ -6,6 +6,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
   * [aiorwlock](https://pypi.python.org/pypi/aiorwlock): Read write lock for asyncio
   * [aioutils](https://pypi.python.org/pypi/aioutils): Python3 Asyncio Utils, Group (like gevent.pool.Group), Pool (like gevent.pool.Pool), Bag and OrderedBag
   * [tasklocals](https://github.com/vkryachko/tasklocals): Task-local variables
+  * [janus](https://github.com/aio-libs/janus): Thread-safe asyncio-aware queue
 
 ## Unit testing ##
 
