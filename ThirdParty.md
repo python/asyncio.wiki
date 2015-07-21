@@ -38,6 +38,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
   * **Redis**:
       * [asyncio-redis](http://asyncio-redis.readthedocs.org/), Redis client with pubsub support
       * [aioredis](http://aioredis.readthedocs.org/), Yet another Redis client
+  * **SIP**: [aiosip](https://github.com/Eyepea/aiosip): SIP support for AsyncIO
   * **SSH**: [AsyncSSH](https://github.com/ronf/asyncssh): SSH client and server implementation
   * **WebSockets**: [aiohttp.ws_connect](http://aiohttp.readthedocs.org/en/latest/client_websockets.html): WebSockets client
   * **XMPP (Jabber)**: [slixmpp](http://git.poez.io/slixmpp), SleekXMPP (XMPP Library) fork using asyncio, for poezio
