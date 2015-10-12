@@ -32,7 +32,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
   * **MongoDB**: [asyncio-mongo](https://bitbucket.org/mrdon/asyncio-mongo), MongoDB driver (ported from Twisted)
   * **MPD**: [aiompd](https://github.com/zzzsochi/aiompd), Music Player Daemon client for AsyncIO
   * **MySQL**: [aiomysql](https://github.com/aio-libs/aiomysql), MySQL driver
-  * **ODBC**: [aioodbc](https://github.com/jettify/aioodbc), ODBC client on top of pyodbc
+  * **ODBC**: [aioodbc](https://github.com/jettify/aioodbc), ODBC client on top of pyodbc, works only with python 3.5+
   * **PostgreSQL**:
       * [aiopg](http://aiopg.readthedocs.org/), PostgreSQL client library built on top of psycopg2
       * [aiopg8000](https://github.com/realazthat/aiopg8000), A Pure-Python PostgreSQL driver for AsyncIO
