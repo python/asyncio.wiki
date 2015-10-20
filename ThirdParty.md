@@ -50,6 +50,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
   * **IRC**: [irc3d](https://github.com/gawel/irc3/tree/master/irc3d), irc server library based on irc3
   * **HTTP**: [aiohttp](https://github.com/KeepSafe/aiohttp): http client and server infrastructure for asyncio
   * **SSH**: [AsyncSSH](https://github.com/ronf/asyncssh): SSH client and server implementation
+  * **SMTP/LMTP**: [aiosmtpd](http://aiosmtpd.readthedocs.org/en/latest/): Server implementations and testing frameworks for Simple Mail Transport Protocol and Local Mail Transport Protocol.
 
 # Web Frameworks #
 
