@@ -29,7 +29,9 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
       * [irc3](https://irc3.readthedocs.org/), plugable irc client library based on python's asyncio
       * [bottom](https://github.com/numberoverzero/bottom), asyncio-based rfc2812-compliant IRC Client
   * **memcached**: [aiomemcache](https://github.com/fafhrd91/aiomemcache), minimal memcached client
-  * **MongoDB**: [asyncio-mongo](https://bitbucket.org/mrdon/asyncio-mongo), MongoDB driver (ported from Twisted)
+  * **MongoDB**: 
+      * [Motor](https://motor.readthedocs.org/), official async MongoDB driver
+      * [asyncio-mongo](https://bitbucket.org/mrdon/asyncio-mongo), MongoDB driver (ported from Twisted)
   * **MPD**: [aiompd](https://github.com/zzzsochi/aiompd), Music Player Daemon client for AsyncIO
   * **MySQL**: [aiomysql](https://github.com/aio-libs/aiomysql), MySQL driver
   * **ODBC**: [aioodbc](https://github.com/aio-libs/aioodbc), ODBC client on top of pyodbc, works only with python 3.5+
