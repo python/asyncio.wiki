@@ -19,7 +19,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
 
   * **AMQP**: [aioamqp](https://github.com/Polyconseil/aioamqp): AMQP implementation using asyncio (Used by RabbitMQ)
   * **AMI**: [panoramisk](https://panoramisk.readthedocs.org/), a library to play with Asterisk's protocols: AMI and FastAGI
-  * **Serial**: [asyncserial](https://github.com/m-labs/asyncserial): asyncio support for pyserial
+  * **PySerial**: [asyncserial](https://github.com/m-labs/asyncserial): asyncio support for pySerial
   * **CouchDB**: [aiocouchdb](http://aiocouchdb.readthedocs.org), CouchDB client
   * **DNS**: [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
   * **ElasticSearch**: [aioes](http://aioes.readthedocs.org/): ElasticSearch client library
