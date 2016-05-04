@@ -19,7 +19,6 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
 
   * **AMQP**: [aioamqp](https://github.com/Polyconseil/aioamqp): AMQP implementation using asyncio (Used by RabbitMQ)
   * **AMI**: [panoramisk](https://panoramisk.readthedocs.org/), a library to play with Asterisk's protocols: AMI and FastAGI
-  * **PySerial**: [asyncserial](https://github.com/m-labs/asyncserial): asyncio support for pySerial
   * **CouchDB**: [aiocouchdb](http://aiocouchdb.readthedocs.org), CouchDB client
   * **DNS**: [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
   * **ElasticSearch**: [aioes](http://aioes.readthedocs.org/): ElasticSearch client library
@@ -39,6 +38,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](h
   * **PostgreSQL**:
       * [aiopg](http://aiopg.readthedocs.org/), PostgreSQL client library built on top of psycopg2
       * [aiopg8000](https://github.com/realazthat/aiopg8000), A Pure-Python PostgreSQL driver for AsyncIO
+  * **PySerial**: [asyncserial](https://github.com/m-labs/asyncserial): asyncio support for pySerial
   * **Redis**:
       * [asyncio-redis](http://asyncio-redis.readthedocs.org/), Redis client with pubsub support
       * [aioredis](http://aioredis.readthedocs.org/), Yet another Redis client
