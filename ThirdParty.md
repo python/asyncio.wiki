@@ -1,5 +1,9 @@
 See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](http://trollius.readthedocs.org/) (port of asyncio to Python 2).
 
+# Alternative event loop implementations #
+
+  * [uvloop](https://github.com/magicstack/uvloop): Ultra fast implementation of asyncio event loop on top of libuv. Read more about uvloop [here](http://magic.io/blog/uvloop-blazing-fast-python-networking/).
+
 # Libraries #
 
   * [aiofiles](https://github.com/Tinche/aiofiles/): File support for asyncio
