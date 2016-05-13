@@ -1,4 +1,4 @@
-See also [asyncio.org](http://asyncio.org/) (asyncio resources) and [Trollius](http://trollius.readthedocs.org/) (port of asyncio to Python 2).
+See also [asyncio.org](http://asyncio.org/) (asyncio resources).
 
 # Alternative event loop implementations #
 
