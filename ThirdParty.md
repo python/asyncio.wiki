@@ -11,6 +11,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources).
   * [aioutils](https://pypi.python.org/pypi/aioutils): Python3 Asyncio Utils, Group (like gevent.pool.Group), Pool (like gevent.pool.Pool), Bag and OrderedBag
   * [tasklocals](https://github.com/vkryachko/tasklocals): Task-local variables
   * [janus](https://github.com/aio-libs/janus): Thread-safe asyncio-aware queue
+  * [asyncio_extras](https://pypi.python.org/pypi/asyncio_extras): asynchronous generator/context manager support, thread pool integration, async file operations and more
 
 ## Unit testing ##
 
