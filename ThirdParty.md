@@ -33,6 +33,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources).
   * **IRC**:
       * [irc3](https://irc3.readthedocs.org/), plugable irc client library based on python's asyncio
       * [bottom](https://github.com/numberoverzero/bottom), asyncio-based rfc2812-compliant IRC Client
+  * **Kafka**: [aiokafka](https://github.com/aio-libs/aiokafka): Full featured Kafka client for Kafka 9.0.0+
   * **memcached**: [aiomemcache](https://github.com/fafhrd91/aiomemcache), minimal memcached client
   * **MongoDB**: 
       * [Motor](https://motor.readthedocs.org/), official async MongoDB driver
