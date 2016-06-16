@@ -76,6 +76,7 @@ Looking for WSGI? Read this thread: [WSGI implementation compatible with asyncio
   * [aiopyramid](https://pypi.python.org/pypi/aiopyramid): Tools for running [pyramid](https://pypi.python.org/pypi/pyramid) using asyncio
   * [aiotraversal](https://github.com/zzzsochi/aiotraversal): Web framework for big complicated applications based on aiohttp
   * [aiowsgi](https://github.com/gawel/aiowsgi): minimalist wsgi server using asyncio
+  * [Growler](https://github.com/pyGrowler/Growler): A web framework built on top of aiohttp
   * [interest](https://pypi.python.org/pypi/interest): event-driven web framework on top of aiohttp/asyncio
   * [muffin](https://github.com/klen/muffin): A web framework based on Asyncio stack (early alpha)
   * [nacho](https://github.com/avelino/nacho): web framework
