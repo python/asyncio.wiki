@@ -120,7 +120,7 @@ Some people have already written adapters for integrating asyncio with other asy
   * GLib: [gbulb](https://bitbucket.org/a_ba/gbulb), event loop based on GLib
   * [libuv](https://github.com/libuv/libuv): [aiouv](https://github.com/saghul/aiouv), an event loop implementation for asyncio based on [pyuv](https://pyuv.readthedocs.org/)
   * Qt: [Quamash](https://github.com/harvimt/quamash), implementation of the PEP 3156 Event-Loop with Qt.
-  * [Tornado](https://github.com/facebook/tornado) has [experimental asyncio support](https://groups.google.com/forum/#!topic/python-tulip/hg0HzhoPuFE) built right into it.
+  * [Tornado](https://github.com/tornadoweb/tornado) has [experimental asyncio support](https://groups.google.com/forum/#!topic/python-tulip/hg0HzhoPuFE) built right into it.
   * [ZeroMQ](http://zeromq.org/): 
     * [aiozmq](http://aiozmq.readthedocs.org/), ZeroMQ integration with asyncio
     * [Zantedeschia](https://github.com/takluyver/Zantedeschia), experimental alternative integration between asyncio and ZeroMQ sockets.
