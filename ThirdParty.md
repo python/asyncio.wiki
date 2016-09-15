@@ -46,6 +46,7 @@ See also [asyncio.org](http://asyncio.org/) (asyncio resources).
   * **PostgreSQL**:
       * [aiopg](http://aiopg.readthedocs.org/), PostgreSQL client library built on top of psycopg2
       * [aiopg8000](https://github.com/realazthat/aiopg8000), A Pure-Python PostgreSQL driver for AsyncIO
+      * [asyncpg](https://github.com/MagicStack/asyncpg), A fast PostgreSQL Database Client Library for Python/asyncio
   * **Prometheus**: [prometheus_async](https://prometheus-async.readthedocs.io/en/stable/) adds support for asynchronous frameworks to the official Python client for the Prometheus metrics and monitoring system.
   * **PySerial**: [asyncserial](https://github.com/m-labs/asyncserial): asyncio support for pySerial
   * **Redis**:
