@@ -10,6 +10,7 @@
   * [tasklocals](https://github.com/vkryachko/tasklocals): Task-local variables
   * [janus](https://github.com/aio-libs/janus): Thread-safe asyncio-aware queue
   * [asyncio_extras](https://pypi.python.org/pypi/asyncio_extras): asynchronous generator/context manager support, thread pool integration, async file operations and more
+  * [paco](https://github.com/h2non/paco): Small utility library for coroutine-driven asynchronous programming. 
 
 ## Unit testing ##
 
