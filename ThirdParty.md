@@ -85,6 +85,7 @@ Looking for WSGI? Read this thread: [WSGI implementation compatible with asyncio
   * [nacho](https://github.com/avelino/nacho): web framework
   * [Pulsar](http://pythonhosted.org/pulsar/): Event driven concurrent framework for python. With pulsar you can write asynchronous servers performing one or several activities in different threads and/or processes.
   * [rainfall](https://github.com/mind1master/rainfall): another web framework
+  * [sanic](https://github.com/channelcat/sanic): A Flask-like Python 3.5+ web server that's written to go fast.
   * [Vase](https://github.com/vkryachko/Vase): web framework
 
 ## For WebSockets ##
