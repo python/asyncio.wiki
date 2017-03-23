@@ -26,6 +26,7 @@
       * [aioamqp](https://github.com/Polyconseil/aioamqp): AMQP implementation using asyncio (Used by RabbitMQ)
       * [QBroker](https://github.com/M-o-a-T/qbroker): easy-to-use library based on aioamqp, for pub/sub and RPC
   * **AMI**: [panoramisk](https://panoramisk.readthedocs.org/), a library to play with Asterisk's protocols: AMI and FastAGI
+  * **Cassandra**: [aiocassandra](https://github.com/wikibusiness/aiocassandra), Simple threaded cassandra wrapper for asyncio
   * **CouchDB**: [aiocouchdb](http://aiocouchdb.readthedocs.org), CouchDB client
   * **DNS**: [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
   * **ElasticSearch**: 
