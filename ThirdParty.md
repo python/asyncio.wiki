@@ -30,8 +30,8 @@
   * **DNS**: [aiodns](https://pypi.python.org/pypi/aiodns): Async DNS resolver
   * **ElasticSearch**: 
       * [aioes](http://aioes.readthedocs.org/): ElasticSearch client library
-      * [elasticsearch-py-async] (https://github.com/elastic/elasticsearch-py-async): aiohttp transport for official elasticsearch-py driver
-      * [aioelasticsearch](https://github.com/wikibusiness/aioelasticsearch) aiohttp transport for elasticsearch-py with additional asynchronous interface
+      * [elasticsearch-py-async](https://github.com/elastic/elasticsearch-py-async): aiohttp transport for official elasticsearch-py driver
+      * [aioelasticsearch](https://github.com/wikibusiness/aioelasticsearch): aiohttp transport for elasticsearch-py with additional asynchronous interface
   * **Etcd**: [aioetcd](https://github.com/lisael/aioetcd): Coroutine-based etcd client
   * **Google Hangouts**: [hangups](https://github.com/tdryer/hangups): Client for Google Hangouts
   * **HTTP**: [aiohttp.requests](http://aiohttp.readthedocs.org/en/latest/client.html): http client with Requests-like API.
