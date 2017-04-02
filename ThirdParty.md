@@ -57,6 +57,7 @@
       * [asyncio-redis](http://asyncio-redis.readthedocs.org/), Redis client with pubsub support
       * [aioredis](http://aioredis.readthedocs.org/), Yet another Redis client
   * **Riak**: [aioriak](https://github.com/rambler-digital-solutions/aioriak): Python asyncio client for Riak
+  * **Slack** [aioslacker](https://github.com/wikibusiness/aioslacker): slacker wrapper for asyncio
   * **SIP**: [aiosip](https://github.com/Eyepea/aiosip): SIP support for AsyncIO
   * **Socks**: [aiosocks](https://github.com/nibrag/aiosocks): SOCKS proxy client for asyncio and aiohttp
   * **SSH**: [AsyncSSH](https://github.com/ronf/asyncssh): SSH client and server implementation
