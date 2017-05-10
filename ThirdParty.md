@@ -1,6 +1,7 @@
 # Alternative event loop implementations #
 
   * [uvloop](https://github.com/magicstack/uvloop): Ultra fast implementation of asyncio event loop on top of libuv. Read more about uvloop [here](http://magic.io/blog/uvloop-blazing-fast-python-networking/).
+  * [async-tokio](https://github.com/PyO3/tokio): Asyncio event loop implementation, written in Rust language
 
 # Libraries #
 
