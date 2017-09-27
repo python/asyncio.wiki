@@ -1,3 +1,5 @@
+A list of libraries for AsyncIO is available on PyPI with [Framework::AsyncIO](https://pypi.python.org/pypi?:action=browse&show=all&c=633) classifier.
+
 # Alternative event loop implementations #
 
   * [uvloop](https://github.com/magicstack/uvloop): Ultra fast implementation of asyncio event loop on top of libuv. Read more about uvloop [here](http://magic.io/blog/uvloop-blazing-fast-python-networking/).
