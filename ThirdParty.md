@@ -130,7 +130,7 @@ Some people have already written adapters for integrating asyncio with other asy
 
   * [eventlet](http://eventlet.net/): [greenio](https://github.com/1st1/greenio), Greenlets support for asyncio (PEP 3156)
   * [gevent](http://www.gevent.org/): [tulipcore](https://github.com/decentfox/tulipcore), run gevent code on top of asyncio, alternative gevent core loop
-  * GLib: [gbulb](https://bitbucket.org/a_ba/gbulb), event loop based on GLib
+  * GLib: [gbulb](https://github.com/nathan-hoad/gbulb), event loop based on GLib
   * [libuv](https://github.com/libuv/libuv): [aiouv](https://github.com/saghul/aiouv), an event loop implementation for asyncio based on [pyuv](https://pyuv.readthedocs.org/)
   * Qt: [Quamash](https://github.com/harvimt/quamash), implementation of the PEP 3156 Event-Loop with Qt.
   * [Tornado](https://github.com/tornadoweb/tornado) has [experimental asyncio support](https://groups.google.com/forum/#!topic/python-tulip/hg0HzhoPuFE) built right into it.
