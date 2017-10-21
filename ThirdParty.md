@@ -152,6 +152,7 @@ Some people have already written adapters for integrating asyncio with other asy
   * Serial port using the serial module, see [using serial port in python3 asyncio](https://stackoverflow.com/questions/21666106/using-serial-port-in-python3-asyncio) at Stackoverflow, serial.Serial can be registered with loop.add\_reader().
   * [async_lru](https://github.com/wikibusiness/async_lru): port of functools.lru_cache to asyncio
   * [GoogleScraper](https://github.com/NikolaiT/GoogleScraper): A Python module to scrape several search engines (like Google, Yandex, Bing, Duckduckgo, Baidu and others) by using proxies (socks4/5, http proxy) and with many different IP's.
+  * [aiotasks](https://github.com/cr0hn/aiotasks): A Celery like task manager that distributes Asyncio coroutines.
 
 # Filesystem #
 
