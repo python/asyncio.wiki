@@ -68,6 +68,7 @@ A list of libraries for AsyncIO is available on PyPI with [Framework::AsyncIO](h
   * **XMPP (Jabber)**: 
       * [slixmpp](http://git.poez.io/slixmpp), SleekXMPP (XMPP Library) fork using asyncio, for poezio, 
       * [aioxmpp](https://github.com/horazont/aioxmpp), from scratch XMPP library for asyncio (alpha)
+  * **Zipkin**: [aiozipkin](https://github.com/aio-libs/aiozipkin): Distributed tracing instrumentation for asyncio with zipkin
 
 ## Servers ##
 
