@@ -15,6 +15,8 @@ A list of libraries for AsyncIO is available on PyPI with [Framework::AsyncIO](h
   * [janus](https://github.com/aio-libs/janus): Thread-safe asyncio-aware queue
   * [asyncio_extras](https://pypi.python.org/pypi/asyncio_extras): asynchronous generator/context manager support, thread pool integration, async file operations and more
   * [paco](https://github.com/h2non/paco): Small utility library for coroutine-driven asynchronous programming
+  * [aioconsole](https://github.com/vxgmichel/aioconsole): Asynchronous console and interfaces for asyncio
+  * [aiostream](https://github.com/vxgmichel/aiostream): Generator-based operators for asynchronous iteration
 
 ## Unit testing ##
 
