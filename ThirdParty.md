@@ -125,7 +125,6 @@ Looking for WSGI? Read this thread: [WSGI implementation compatible with asyncio
 # Run asyncio on top of #
 
   * eventlet: [aioeventlet](http://aioeventlet.readthedocs.org/), asyncio API implemented on top of eventlet
-  * gevent: [aiogevent](https://pypi.python.org/pypi/aiogevent), asyncio API implemented on top of gevent
 
 # Adapters for other event loops #
 
